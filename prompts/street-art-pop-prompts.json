@@ -1,0 +1,108 @@
+{
+  "version": "1.0",
+  "description": "AI image prompts for street art and graffiti-influenced Pop Art — primarily Keith Haring and Jean-Michel Basquiat styles. Two distinct visual systems requiring different prompt approaches.",
+  "styles": ["haring", "basquiat"],
+  "prompts": [
+    {
+      "id": "haring-radiant-baby",
+      "name": "Haring Radiant Baby — Core Icon",
+      "substyle": "haring",
+      "base_prompt": "Keith Haring style, crawling baby radiating energy lines from body, thick uniform black continuous outline, flat white fill inside outlines on black background, radiant short lines emanating outward from figure, simple geometric simplified figure, chalk drawing aesthetic",
+      "midjourney_version": "Keith Haring Radiant Baby, crawling infant with radiant energy lines, thick black line on dark background, chalk drawing style, flat bold icon --ar 1:1 --style raw",
+      "dalle_version": "Keith Haring's signature Radiant Baby: a simplified crawling infant figure rendered with thick uniform black outlines, radiant short lines emanating from the body suggesting energy and movement, white fill on dark background, chalk-drawing simplicity, no realistic detail, no gradients",
+      "style_keywords": ["radiant baby", "energy lines", "chalk drawing", "continuous line", "black background"],
+      "surface_note": "Original: white chalk on black subway ad paper"
+    },
+    {
+      "id": "haring-barking-dog",
+      "name": "Haring Barking Dog",
+      "substyle": "haring",
+      "base_prompt": "Keith Haring style barking dog, bold continuous outline, simplified geometric dog figure with lines indicating bark/energy, flat bright [color] fill, thick uniform black outline, energetic gesture, no realistic detail",
+      "midjourney_version": "Keith Haring barking dog icon, thick black continuous outline, flat [color] fill, energetic barking lines, simplified geometric dog, bold graphic --ar 1:1",
+      "style_keywords": ["barking dog", "Haring icon", "energetic lines", "simplified figure"]
+    },
+    {
+      "id": "haring-dancing-figures",
+      "name": "Haring Dancing Human Figures",
+      "substyle": "haring",
+      "base_prompt": "Keith Haring style, multiple dancing human figures, thick uniform continuous black outlines, flat primary color fills (different color per figure), energetic movement indicated by radiant lines, all-over composition filling the frame, simplified cartoonish figures, no facial features, no gradients",
+      "midjourney_version": "Keith Haring dancing figures, multiple simplified humans, thick black outlines, flat primary colors each figure, radiant energy lines, all-over composition, joyful movement --ar 2:1",
+      "dalle_version": "Multiple dancing human figures in Keith Haring's style: thick uniform continuous black outlines, each figure filled with a different flat primary color (red, yellow, blue, green), energetic radiant lines indicating movement, simplified cartoonish forms with no facial detail, no gradients, all-over composition filling the entire frame",
+      "style_keywords": ["dancing figures", "multiple figures", "all-over", "primary colors", "energy lines"]
+    },
+    {
+      "id": "haring-subway-chalk",
+      "name": "Haring Subway Chalk Drawing Style",
+      "substyle": "haring",
+      "base_prompt": "Keith Haring subway chalk drawing style, [subject] as white bold figure on black background, chalk-on-blackboard aesthetic, thick continuous white outline, energetic lines, simple bold icons, no color fills — black and white only, chalk texture",
+      "midjourney_version": "Keith Haring subway chalk style, [subject], white bold line drawing on black, chalk texture, energetic icon, black ground --ar 1:1 --style raw",
+      "dalle_version": "[Subject] in Keith Haring's subway chalk drawing style: thick continuous white outline on black background, chalk-on-dark aesthetic, simple bold iconic figure with energetic radiant lines, black and white only, chalk texture visible on lines",
+      "style_keywords": ["subway chalk", "black ground", "white line", "two-color only"],
+      "historical_note": "Haring's 1980-85 NYC subway drawings: white chalk on black advertising paper"
+    },
+    {
+      "id": "haring-mural-color",
+      "name": "Haring Mural Full Color",
+      "substyle": "haring",
+      "base_prompt": "Keith Haring mural style, [scene with multiple figures], full primary and secondary color fills, thick black outlines on all figures, energetic all-over composition, overlapping interacting simplified figures, democratic accessible imagery, flat colors no gradients, joyful energetic scene",
+      "midjourney_version": "Keith Haring mural style, [scene], full primary/secondary colors, thick black outlines, all-over figures, energetic overlapping, flat fills --ar 3:1",
+      "style_keywords": ["mural", "all-over", "full color", "overlapping figures", "accessible"],
+      "color_palette": "Red, yellow, blue, green, orange, black outlines"
+    },
+    {
+      "id": "haring-ufo-abduction",
+      "name": "Haring UFO / Surveillance Theme",
+      "substyle": "haring",
+      "base_prompt": "Keith Haring style, UFO hovering over human figure with beam of light indicated by radiating lines, thick black continuous outlines, flat color fills, simplified geometric flying saucer and human form, energetic line work, Haring iconography",
+      "midjourney_version": "Keith Haring UFO abduction, flying saucer over human figure, thick black outlines, flat colors, radiating beam lines, simplified icons --ar 1:1",
+      "style_keywords": ["UFO", "surveillance", "alien abduction", "beam of light", "Haring icon"]
+    },
+    {
+      "id": "basquiat-skull",
+      "name": "Basquiat Skull / Untitled",
+      "substyle": "basquiat",
+      "base_prompt": "Jean-Michel Basquiat neo-expressionist painting style, skull or head with exposed anatomy, raw layered paint surface on canvas, bold crude brushwork, anatomical diagram labels as text, crown symbol, black and ochre dominant palette, raw canvas showing through, expressive marks, graffiti-influenced",
+      "midjourney_version": "Basquiat style skull, raw canvas texture, layered paint, crude brushwork, anatomical text labels, crown symbol, ochre black white, graffiti neo-expressionist --ar 1:1 --style raw",
+      "dalle_version": "A skull or head in Jean-Michel Basquiat's style: raw layered paint on canvas with visible texture history, bold crude brushwork in black and ochre, hand-written anatomical labels integrated into the image, crown symbol (♛) present, raw canvas ground visible through paint, graffiti-influenced mark-making, no clean lines or systematic approach",
+      "style_keywords": ["skull", "anatomy", "crown", "raw canvas", "layered paint", "anatomical labels"],
+      "color_palette": "Raw canvas #F5F0E8, black #1A1A1A, yellow ochre #CC9900, cobalt blue #0047AB, cadmium red #CC0022"
+    },
+    {
+      "id": "basquiat-text-field",
+      "name": "Basquiat Text-Heavy Painting",
+      "substyle": "basquiat",
+      "base_prompt": "Jean-Michel Basquiat style painting with text as primary element, scrawled handwritten words, crossed-out words visible beneath paint, repeated words and names, SAMO copyright symbol, raw canvas texture, layered marks, anatomical and social text fragments, collaged newsprint edges, expressive raw surface",
+      "midjourney_version": "Basquiat text painting, scrawled crossed-out words, SAMO© tag, raw canvas, layered paint, handwritten names and symbols, neo-expressionist --ar 4:3",
+      "dalle_version": "A painting in Jean-Michel Basquiat's style with text as primary visual content: scrawled handwritten words in mixed uppercase/lowercase, several words crossed out with single lines (but still readable), word repetition for emphasis, © copyright symbols used ironically, raw canvas visible as ground, layered acrylic marks, paint drips",
+      "style_keywords": ["text dominant", "crossed-out words", "SAMO", "copyright symbol", "handwritten"],
+      "text_motifs": ["© SAMO", "CROWN", "athlete names", "medical terms", "crossed-out words"]
+    },
+    {
+      "id": "basquiat-hero-figure",
+      "name": "Basquiat Heroic Figure",
+      "substyle": "basquiat",
+      "base_prompt": "Jean-Michel Basquiat style heroic figure, Black male protagonist depicted with crown symbol, raw expressive marks, simplified figure with spiky head/afro in crude outline, mixed text and image, layered paint on raw canvas, ochre and black palette, energy and dignity",
+      "midjourney_version": "Basquiat heroic figure, crown symbol, spiky outlined figure, raw canvas, layered paint, dignity energy, text fragments, neo-expressionist --ar 2:3",
+      "dalle_version": "A heroic figure in Jean-Michel Basquiat's style: a simplified human figure with spiky crown-like head rendered in crude bold outlines, crown symbol (♛) present, raw layered paint surface with visible history, mixed handwritten text elements, ochre and black dominant with red accent, expression of dignity and cultural authority",
+      "style_keywords": ["heroic figure", "crown symbol", "dignity", "Black protagonist", "crude outline"]
+    },
+    {
+      "id": "basquiat-samo-graffiti",
+      "name": "Basquiat SAMO Graffiti Aesthetic",
+      "substyle": "basquiat",
+      "base_prompt": "Jean-Michel Basquiat SAMO tag graffiti aesthetic, urban wall surface, spray paint text fragments and symbols, SAMO© tag, crude hand-drawn figures, layered spray paint over existing surfaces, street art origins aesthetic, anarchic text placement",
+      "midjourney_version": "Basquiat SAMO graffiti style, urban wall, spray paint text and figures, SAMO© tag, crude drawings, anarchic text, street origins --ar 3:2",
+      "style_keywords": ["SAMO", "graffiti", "spray paint", "urban wall", "street origins"],
+      "historical_note": "SAMO (Same Old Shit) was Basquiat's graffiti tag from 1978-1980 before gallery career"
+    },
+    {
+      "id": "haring-pop-shop",
+      "name": "Haring Pop Shop Print Style",
+      "substyle": "haring",
+      "base_prompt": "Keith Haring Pop Shop print style, black and white or two-color serigraphy, iconic Haring figures on bright single-color background, clean flat graphic, accessible consumer-friendly imagery, print shop quality, democratic art design",
+      "midjourney_version": "Keith Haring Pop Shop print, [subject] with signature black outlines on [bright color] background, flat graphic, serigraphy clean print quality --ar 1:1",
+      "style_keywords": ["Pop Shop", "serigraphy", "two-color", "consumer friendly", "democratic"],
+      "historical_note": "Pop Shop (1986–2005) was Haring's accessible retail channel — prints, posters, t-shirts"
+    }
+  ]
+}

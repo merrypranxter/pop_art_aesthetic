@@ -1,0 +1,209 @@
+{
+  "version": "1.0",
+  "description": "Pop Art color palette systems. Each palette represents a coherent color scheme for a specific substyle or artist variant. Use these for AI prompting, shader uniforms, or design system implementation.",
+  "palettes": [
+    {
+      "id": "warhol-marilyn-pink",
+      "name": "Warhol Marilyn — Hot Pink",
+      "substyle": "warhol",
+      "description": "Classic Warhol portrait palette: hot pink ground, vivid non-naturalistic face colors",
+      "colors": [
+        { "role": "background", "hex": "#FF69B4", "rgb": [255, 105, 180], "name": "Hot Pink" },
+        { "role": "face", "hex": "#FFD700", "rgb": [255, 215, 0], "name": "Gold Yellow" },
+        { "role": "hair", "hex": "#FFFF00", "rgb": [255, 255, 0], "name": "Electric Yellow" },
+        { "role": "lips", "hex": "#FF0000", "rgb": [255, 0, 0], "name": "Pure Red" },
+        { "role": "eye_shadow", "hex": "#00CED1", "rgb": [0, 206, 209], "name": "Dark Turquoise" },
+        { "role": "outline", "hex": "#000000", "rgb": [0, 0, 0], "name": "Black" }
+      ],
+      "combination_rules": ["high-contrast background-to-face", "non-naturalistic skin", "single flat background"],
+      "avoid": ["gradients", "naturalistic skin tone", "more than 6 colors"]
+    },
+    {
+      "id": "warhol-marilyn-electric-blue",
+      "name": "Warhol Marilyn — Electric Blue",
+      "substyle": "warhol",
+      "description": "Blue variant of the Marilyn portrait series",
+      "colors": [
+        { "role": "background", "hex": "#0047AB", "rgb": [0, 71, 171], "name": "Cobalt Blue" },
+        { "role": "face", "hex": "#98FB98", "rgb": [152, 251, 152], "name": "Pale Green" },
+        { "role": "hair", "hex": "#FFD700", "rgb": [255, 215, 0], "name": "Gold" },
+        { "role": "lips", "hex": "#FF1493", "rgb": [255, 20, 147], "name": "Deep Pink" },
+        { "role": "eye_shadow", "hex": "#FF8C00", "rgb": [255, 140, 0], "name": "Dark Orange" },
+        { "role": "outline", "hex": "#000000", "rgb": [0, 0, 0], "name": "Black" }
+      ],
+      "combination_rules": ["cool background", "warm face", "contrasting accent"],
+      "avoid": ["gradients", "naturalistic colors"]
+    },
+    {
+      "id": "warhol-marilyn-orange",
+      "name": "Warhol Marilyn — Orange",
+      "substyle": "warhol",
+      "description": "Orange/warm variant of Marilyn portrait",
+      "colors": [
+        { "role": "background", "hex": "#FF6600", "rgb": [255, 102, 0], "name": "Dark Orange" },
+        { "role": "face", "hex": "#FF69B4", "rgb": [255, 105, 180], "name": "Hot Pink" },
+        { "role": "hair", "hex": "#FFFF00", "rgb": [255, 255, 0], "name": "Yellow" },
+        { "role": "lips", "hex": "#CC0000", "rgb": [204, 0, 0], "name": "Deep Red" },
+        { "role": "eye_shadow", "hex": "#9400D3", "rgb": [148, 0, 211], "name": "Violet" },
+        { "role": "outline", "hex": "#000000", "rgb": [0, 0, 0], "name": "Black" }
+      ],
+      "combination_rules": ["warm dominant, cool accent"],
+      "avoid": ["naturalistic"]
+    },
+    {
+      "id": "warhol-marilyn-lime",
+      "name": "Warhol Marilyn — Lime",
+      "substyle": "warhol",
+      "description": "Lime/green variant",
+      "colors": [
+        { "role": "background", "hex": "#90EE90", "rgb": [144, 238, 144], "name": "Light Green" },
+        { "role": "face", "hex": "#FF69B4", "rgb": [255, 105, 180], "name": "Pink" },
+        { "role": "hair", "hex": "#8B4513", "rgb": [139, 69, 19], "name": "Saddle Brown" },
+        { "role": "lips", "hex": "#FF4500", "rgb": [255, 69, 0], "name": "Orange Red" },
+        { "role": "eye_shadow", "hex": "#00008B", "rgb": [0, 0, 139], "name": "Dark Blue" },
+        { "role": "outline", "hex": "#000000", "rgb": [0, 0, 0], "name": "Black" }
+      ],
+      "combination_rules": ["light background, vivid face"],
+      "avoid": []
+    },
+    {
+      "id": "warhol-campbells",
+      "name": "Warhol Campbell's Soup",
+      "substyle": "warhol",
+      "description": "Product label colors from Campbell's Soup Cans series — close to original packaging, slightly intensified",
+      "colors": [
+        { "role": "can_body", "hex": "#FFFFFF", "rgb": [255, 255, 255], "name": "White" },
+        { "role": "label_band_top", "hex": "#CC0000", "rgb": [204, 0, 0], "name": "Campbell Red" },
+        { "role": "label_band_bottom", "hex": "#CC0000", "rgb": [204, 0, 0], "name": "Campbell Red" },
+        { "role": "gold_accent", "hex": "#C8A000", "rgb": [200, 160, 0], "name": "Muted Gold" },
+        { "role": "text", "hex": "#CC0000", "rgb": [204, 0, 0], "name": "Red Text" },
+        { "role": "outline", "hex": "#000000", "rgb": [0, 0, 0], "name": "Black" }
+      ],
+      "combination_rules": ["match original product colors", "3-color maximum", "no unnatural substitution"],
+      "avoid": ["arbitrary color reassignment", "too many colors"]
+    },
+    {
+      "id": "warhol-dayglo",
+      "name": "Warhol Day-Glo / Neon (Late Period)",
+      "substyle": "warhol",
+      "description": "Fluorescent palette from Warhol's late 1960s–70s work when fluorescent inks became available",
+      "colors": [
+        { "role": "primary", "hex": "#FF00FF", "rgb": [255, 0, 255], "name": "Fluorescent Magenta" },
+        { "role": "secondary", "hex": "#00FFFF", "rgb": [0, 255, 255], "name": "Fluorescent Cyan" },
+        { "role": "accent_1", "hex": "#CCFF00", "rgb": [204, 255, 0], "name": "Fluorescent Lime" },
+        { "role": "accent_2", "hex": "#FF6600", "rgb": [255, 102, 0], "name": "Hot Orange" },
+        { "role": "accent_3", "hex": "#8B00FF", "rgb": [139, 0, 255], "name": "Electric Violet" },
+        { "role": "outline", "hex": "#000000", "rgb": [0, 0, 0], "name": "Black" }
+      ],
+      "combination_rules": ["maximum saturation", "fluorescent combinations", "use black as grounding"],
+      "avoid": ["desaturated colors", "pastels", "naturalistic"]
+    },
+    {
+      "id": "lichtenstein-primary",
+      "name": "Lichtenstein Primary Comic Palette",
+      "substyle": "lichtenstein",
+      "description": "The canonical Lichtenstein restricted palette — primary colors, black, white, and cyan for halftone dots",
+      "colors": [
+        { "role": "background", "hex": "#FFFFFF", "rgb": [255, 255, 255], "name": "White" },
+        { "role": "primary_red", "hex": "#E8001A", "rgb": [232, 0, 26], "name": "Process Red" },
+        { "role": "primary_yellow", "hex": "#FFEB00", "rgb": [255, 235, 0], "name": "Process Yellow" },
+        { "role": "primary_blue", "hex": "#0033CC", "rgb": [0, 51, 204], "name": "Process Blue" },
+        { "role": "halftone_dots", "hex": "#00BFFF", "rgb": [0, 191, 255], "name": "Deep Sky Blue (dot color)" },
+        { "role": "outline", "hex": "#000000", "rgb": [0, 0, 0], "name": "Black" }
+      ],
+      "combination_rules": ["primaries only", "dots are cyan on white", "outline always black"],
+      "avoid": ["mixed/secondary colors", "gradients", "more than 5 distinct colors", "green", "purple", "brown"]
+    },
+    {
+      "id": "lichtenstein-red-dots",
+      "name": "Lichtenstein — Red Halftone Variant",
+      "substyle": "lichtenstein",
+      "description": "Warm variant using red halftone dots instead of cyan",
+      "colors": [
+        { "role": "background", "hex": "#FFFFFF", "rgb": [255, 255, 255], "name": "White" },
+        { "role": "primary_yellow", "hex": "#FFD700", "rgb": [255, 215, 0], "name": "Yellow" },
+        { "role": "halftone_dots", "hex": "#FF3344", "rgb": [255, 51, 68], "name": "Red Dots" },
+        { "role": "accent_blue", "hex": "#0033CC", "rgb": [0, 51, 204], "name": "Blue" },
+        { "role": "outline", "hex": "#000000", "rgb": [0, 0, 0], "name": "Black" }
+      ],
+      "combination_rules": ["warm dot field", "cool accent"],
+      "avoid": ["cool dots and warm fill on same form"]
+    },
+    {
+      "id": "haring-black-white",
+      "name": "Haring — Subway (Black + White)",
+      "substyle": "haring",
+      "description": "Original subway chalk drawing palette — white line on black ground",
+      "colors": [
+        { "role": "background", "hex": "#1A1A1A", "rgb": [26, 26, 26], "name": "Near Black" },
+        { "role": "line", "hex": "#FFFFFF", "rgb": [255, 255, 255], "name": "White" }
+      ],
+      "combination_rules": ["two colors only", "line is primary", "fill is secondary"],
+      "avoid": ["more than 2 colors", "gradients", "halftone"]
+    },
+    {
+      "id": "haring-primary",
+      "name": "Haring — Primary Mural Palette",
+      "substyle": "haring",
+      "description": "Full primary/secondary palette for Haring mural work",
+      "colors": [
+        { "role": "background", "hex": "#FF0000", "rgb": [255, 0, 0], "name": "Red" },
+        { "role": "figure_1", "hex": "#FFFF00", "rgb": [255, 255, 0], "name": "Yellow" },
+        { "role": "figure_2", "hex": "#0000FF", "rgb": [0, 0, 255], "name": "Blue" },
+        { "role": "figure_3", "hex": "#00CC00", "rgb": [0, 204, 0], "name": "Green" },
+        { "role": "figure_4", "hex": "#FF6600", "rgb": [255, 102, 0], "name": "Orange" },
+        { "role": "outline", "hex": "#000000", "rgb": [0, 0, 0], "name": "Black" }
+      ],
+      "combination_rules": ["pure primaries/secondaries", "flat fill", "outline always black", "no gradient"],
+      "avoid": ["pastels", "earth tones", "desaturated"]
+    },
+    {
+      "id": "basquiat-raw",
+      "name": "Basquiat — Raw Canvas Palette",
+      "substyle": "basquiat",
+      "description": "Basquiat's characteristic palette with raw canvas, black, and vivid accents",
+      "colors": [
+        { "role": "canvas", "hex": "#F5F0E8", "rgb": [245, 240, 232], "name": "Raw Canvas" },
+        { "role": "primary_mark", "hex": "#1A1A1A", "rgb": [26, 26, 26], "name": "Near Black" },
+        { "role": "accent_red", "hex": "#CC0022", "rgb": [204, 0, 34], "name": "Cadmium Red" },
+        { "role": "accent_blue", "hex": "#0047AB", "rgb": [0, 71, 171], "name": "Cobalt Blue" },
+        { "role": "accent_yellow", "hex": "#CC9900", "rgb": [204, 153, 0], "name": "Yellow Ochre" },
+        { "role": "white_highlight", "hex": "#FFFFFF", "rgb": [255, 255, 255], "name": "Titanium White" }
+      ],
+      "combination_rules": ["raw canvas base visible", "expressionist color application", "not flat fills"],
+      "avoid": ["perfectly flat fills", "mechanical application", "fluorescent colors"]
+    },
+    {
+      "id": "digital-pop-neon",
+      "name": "Digital-Age Pop — Neon",
+      "substyle": "digital-pop",
+      "description": "Contemporary neon Pop palette for digital-age applications",
+      "colors": [
+        { "role": "background", "hex": "#000000", "rgb": [0, 0, 0], "name": "Black" },
+        { "role": "primary", "hex": "#FF007F", "rgb": [255, 0, 127], "name": "Neon Pink" },
+        { "role": "secondary", "hex": "#00FFFF", "rgb": [0, 255, 255], "name": "Cyan" },
+        { "role": "accent", "hex": "#00FF41", "rgb": [0, 255, 65], "name": "Neon Green" },
+        { "role": "highlight", "hex": "#FFFFFF", "rgb": [255, 255, 255], "name": "White" },
+        { "role": "mid", "hex": "#FF6600", "rgb": [255, 102, 0], "name": "Electric Orange" }
+      ],
+      "combination_rules": ["dark background", "neon accents on dark", "RGB primaries not CMYK"],
+      "avoid": ["white backgrounds", "pastels", "warm neutral tones"]
+    },
+    {
+      "id": "digital-pop-vaporwave",
+      "name": "Digital-Age Pop — Vaporwave",
+      "substyle": "digital-pop",
+      "description": "Vaporwave-inflected Pop palette: retrowave electronics aesthetic",
+      "colors": [
+        { "role": "background", "hex": "#2D0054", "rgb": [45, 0, 84], "name": "Deep Purple" },
+        { "role": "primary", "hex": "#FF71CE", "rgb": [255, 113, 206], "name": "Pastel Pink" },
+        { "role": "secondary", "hex": "#01CDFE", "rgb": [1, 205, 254], "name": "Cyan Blue" },
+        { "role": "accent_1", "hex": "#B967FF", "rgb": [185, 103, 255], "name": "Lavender" },
+        { "role": "accent_2", "hex": "#05FFA1", "rgb": [5, 255, 161], "name": "Seafoam Green" },
+        { "role": "text", "hex": "#FFFFFF", "rgb": [255, 255, 255], "name": "White" }
+      ],
+      "combination_rules": ["dark purple base", "pastel on dark", "high saturation despite softer hues"],
+      "avoid": ["warm earth tones", "orange", "brown"]
+    }
+  ]
+}

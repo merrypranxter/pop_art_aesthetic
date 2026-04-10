@@ -1,0 +1,132 @@
+{
+  "version": "1.0",
+  "description": "AI image prompts for contemporary digital-age Pop Art. Covers vaporwave, neon, glitch, pixel art, and meme aesthetics as extensions of Pop Art logic into digital media.",
+  "style_anchor": "contemporary digital pop art",
+  "substyles": ["vaporwave-pop", "glitch-pop", "pixel-pop", "neon-pop", "meme-pop"],
+  "prompts": [
+    {
+      "id": "digital-pop-neon-portrait",
+      "name": "Neon Pop Portrait",
+      "substyle": "neon-pop",
+      "base_prompt": "contemporary neon pop art portrait, flat digital illustration style, neon hot pink and cyan on black background, bold black outlines, flat saturated fills, maximum chroma saturation, digital graphic, no gradients, neon sign aesthetic applied to portrait",
+      "midjourney_version": "[subject] neon pop art portrait, hot pink cyan neon, black background, bold outlines, flat fills, maximum saturation, contemporary digital pop --ar 1:1",
+      "dalle_version": "A portrait of [subject] in contemporary neon Pop Art style: flat digital illustration with hot pink and cyan fills on black background, bold black outlines, maximum chroma saturation, neon sign color logic, no gradients, no photorealistic shadows",
+      "style_keywords": ["neon", "dark background", "hot pink", "cyan", "maximum saturation", "flat digital"],
+      "color_palette": {
+        "background": "#000000",
+        "primary": "#FF007F",
+        "secondary": "#00FFFF",
+        "accent": "#CCFF00",
+        "outline": "#000000"
+      }
+    },
+    {
+      "id": "vaporwave-pop-consumer",
+      "name": "Vaporwave Pop Consumer Object",
+      "substyle": "vaporwave-pop",
+      "base_prompt": "vaporwave aesthetic pop art, [consumer object or technology] in retrowave 80s color palette, lavender and pink and cyan, palm tree or column silhouette optional, flat digital graphic, retro computer graphic quality, nostalgia commodity aesthetic, grid perspective floor optional",
+      "midjourney_version": "[object] vaporwave pop art, lavender pink cyan, 80s retro digital, flat graphic, synthwave aesthetic, grid floor, retrowave --ar 1:1",
+      "dalle_version": "[Consumer object or product] rendered in vaporwave Pop Art style: lavender/pink/cyan color palette, flat digital graphic quality reminiscent of 1980s computer graphics, retrowave aesthetic, optional gradient sky background with palm trees or classical columns, consumer commodity fetish aesthetic in retrowave",
+      "style_keywords": ["vaporwave", "retrowave", "80s computer", "lavender pink cyan", "nostalgia commodity"],
+      "color_palette": {
+        "background": "#2D0054",
+        "primary": "#FF71CE",
+        "secondary": "#01CDFE",
+        "accent": "#B967FF",
+        "highlight": "#05FFA1"
+      },
+      "typical_subjects": ["bust of classical statue", "shopping mall", "VHS cassette", "computer monitor", "pizza", "sports car"]
+    },
+    {
+      "id": "glitch-pop-portrait",
+      "name": "Glitch Pop Portrait",
+      "substyle": "glitch-pop",
+      "base_prompt": "glitch art pop portrait, [subject], RGB color channel separation effect with cyan and red fringing, scan line texture, digital data corruption aesthetic, flat vivid base colors with glitch artifacts, contemporary digital pop art, neon palette, dark background",
+      "midjourney_version": "[subject] glitch pop art, RGB channel separation, scan lines, data corruption, neon colors on dark, digital glitch aesthetic --ar 1:1 --style raw",
+      "dalle_version": "A portrait of [subject] with glitch art effects in Pop Art style: RGB color channel separation creating cyan/red fringing around forms, horizontal scan line texture, flat neon base colors (pink, cyan, lime) on dark background, digital data corruption aesthetic as Pop texture",
+      "style_keywords": ["glitch", "RGB shift", "color channel separation", "scan lines", "data corruption"],
+      "glitch_effects": [
+        "RGB channel separation: R, G, B shifted horizontally ±4px",
+        "Horizontal scan lines: 2px dark lines every 4px",
+        "Random pixel scatter: 0.5% of pixels displaced",
+        "Optional: JPEG block artifacts in low detail areas"
+      ]
+    },
+    {
+      "id": "pixel-pop-character",
+      "name": "Pixel Art Pop Character",
+      "substyle": "pixel-pop",
+      "base_prompt": "pixel art pop portrait, 8-bit or 16-bit style, limited color palette (16-32 colors), visible pixel grid, ordered dithering for gradient areas, flat saturated colors, pixel character at low resolution enlarged, retro video game aesthetic as Pop Art",
+      "midjourney_version": "[subject] pixel art pop, 16-bit style, limited palette, visible pixels, flat colors, retro game aesthetic, enlarged pixel grid --ar 1:1 --style raw",
+      "dalle_version": "[Subject] as pixel art Pop Art: 8/16-bit video game character style, limited indexed color palette (16-32 colors), clearly visible square pixels, flat saturated primary colors, ordered dithering for shading rather than smooth gradients, retro video game aesthetic as contemporary Pop Art statement",
+      "style_keywords": ["pixel art", "8-bit", "16-bit", "indexed color", "visible pixels", "dithering"],
+      "pixel_specs": {
+        "resolution_equivalent": "64x64 to 256x256 pixels, then scaled up 4-8x",
+        "color_depth": "16-256 color indexed palette",
+        "shading_method": "ordered dithering (checkerboard pattern for midtones)"
+      }
+    },
+    {
+      "id": "meme-pop-format",
+      "name": "Meme Pop Art Format",
+      "substyle": "meme-pop",
+      "base_prompt": "internet meme format as pop art, [subject], Impact font text top and bottom, flat high-contrast background, contemporary commodity or celebrity subject, direct graphic confrontation, democratic internet aesthetic, meme as contemporary Pop Art",
+      "midjourney_version": "[subject] internet meme pop art, Impact font overlay, flat background, high contrast, contemporary graphic, meme aesthetic --ar 1:1",
+      "dalle_version": "[Subject] in internet meme format as Pop Art: flat high-contrast background, Impact font white text with black outline at top and bottom of image (classic meme format), contemporary commodity or recognizable subject, direct graphic confrontation — the meme as continuation of Warhol's mass-media appropriation",
+      "style_keywords": ["meme format", "Impact font", "internet culture", "contemporary Pop", "democratic"],
+      "concept_notes": "Frames internet meme culture as contemporary descendant of Pop Art's mass-media appropriation strategy"
+    },
+    {
+      "id": "digital-pop-product-logo",
+      "name": "Digital Pop — App Icon / Tech Product",
+      "substyle": "neon-pop",
+      "base_prompt": "pop art treatment of contemporary technology product or app icon, [product], vivid flat graphic, simplified clean icon, flat color fills no gradients, bold black outline optional, contemporary commodity fetish — tech product as Pop Art subject (continuation of Warhol's Campbell's Soup logic)",
+      "midjourney_version": "[tech product/app] pop art, flat vivid graphic, simplified icon treatment, flat fills, contemporary commodity art --ar 1:1",
+      "dalle_version": "The [tech product, app icon, or social media logo] treated as Pop Art subject in the tradition of Warhol's Campbell's Soup Cans: flat simplified graphic reproduction, vivid flat color fills without gradients, the contemporary tech product as fetish object — Pop Art logic applied to digital-age commodities",
+      "style_keywords": ["tech product", "app icon", "contemporary commodity", "Warhol logic", "tech fetish"],
+      "concept": "Tech products and apps are contemporary equivalents of the commercial products Warhol appropriated"
+    },
+    {
+      "id": "digital-pop-warhol-selfie",
+      "name": "Digital Pop — Social Media Selfie Grid",
+      "substyle": "neon-pop",
+      "base_prompt": "Andy Warhol grid treatment applied to social media selfie aesthetic, 4x4 grid of [subject] with vivid color variations per panel, Instagram filter logic applied as Warhol serial variation, flat fills, non-naturalistic color, contemporary Pop portrait",
+      "midjourney_version": "[subject] Warhol selfie grid, 4 panels, Instagram color filters as Warhol serial variation, vivid flat fills, non-naturalistic colors, contemporary Pop --ar 1:1",
+      "dalle_version": "[Subject's] selfie treated as a Warhol silkscreen grid: 4 panels of the same image, each with different vivid flat color treatment analogous to Instagram filter variations but more extreme (electric pink face, lime green hair, etc.), flat fills without gradients, the selfie as contemporary celebrity/product",
+      "style_keywords": ["selfie", "Instagram filter", "social media portrait", "contemporary Warhol"],
+      "concept": "Instagram filter culture is digital-age serial color variation — Warhol grid logic in smartphone form"
+    },
+    {
+      "id": "digital-pop-advertisement",
+      "name": "Digital Pop — Social Media Ad Aesthetic",
+      "substyle": "meme-pop",
+      "base_prompt": "pop art treatment of social media advertisement aesthetic, over-saturated stock photo style, bold geometric text overlay, flat bright background, click-bait visual language as contemporary Pop subject, internet ad graphics as art form",
+      "midjourney_version": "[subject] social media ad pop art, over-saturated, bold text overlay, bright flat background, click-bait graphic aesthetic, contemporary Pop --ar 1:1",
+      "dalle_version": "Social media advertisement aesthetic treated as Pop Art subject: [subject] with over-saturated flat colors, bold geometric text overlay, bright single-color background, the visual language of click-bait advertising made monumental — continuation of Pop Art's engagement with commercial communication",
+      "style_keywords": ["social media ad", "click-bait aesthetic", "over-saturated", "bold text overlay"],
+      "concept": "Social media ads are contemporary equivalents of the print advertising Pop Art originally appropriated"
+    },
+    {
+      "id": "digital-pop-nft-aesthetic",
+      "name": "Digital Pop — Generative/NFT Aesthetic",
+      "substyle": "pixel-pop",
+      "base_prompt": "generative pop art portrait, trait-based character with interchangeable parts, flat graphic components on flat background, CryptoPunks-adjacent aesthetic, simple pixel or vector figure with modular accessories, digital collectible as contemporary Pop commodity",
+      "midjourney_version": "[character type] generative pop art, trait-based modular character, flat graphic, pixel or vector, interchangeable parts aesthetic, digital collectible --ar 1:1",
+      "style_keywords": ["generative art", "traits-based", "modular character", "digital collectible"],
+      "concept": "Generative profile picture NFTs continue Warhol's serial variation logic — same template, different color/trait combinations"
+    },
+    {
+      "id": "digital-pop-hypercolor",
+      "name": "Digital Pop — Hypercolor / Maximum Saturation",
+      "substyle": "neon-pop",
+      "base_prompt": "maximum saturation digital pop art, [subject], beyond-print neon colors, fluorescent impossible palette, electric colors that exceed physical ink gamut, flat fills at maximum saturation, bold graphic, pure digital light-based color",
+      "midjourney_version": "[subject] maximum saturation digital pop, electric neon beyond-print colors, fluorescent palette, flat fills, pure digital chroma --ar 1:1 --style raw",
+      "dalle_version": "[Subject] rendered in maximum-saturation digital Pop Art: colors at absolute maximum chroma that would be impossible in physical print — electric lime, fluorescent magenta, nuclear cyan — flat fills at 100% saturation, the pure light-based color of digital screens as Pop medium",
+      "style_keywords": ["maximum saturation", "beyond-print", "fluorescent impossible", "nuclear colors", "digital light"],
+      "color_specs": {
+        "note": "Use RGB values at maximum channel values — colors that cannot exist in CMYK print",
+        "examples": ["#FF00FF Magenta", "#00FFFF Cyan", "#CCFF00 Lime", "#FF0066 Neon Pink"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "version": "1.0",
+  "description": "Detailed visual specifications for each major Pop Art substyle. Each spec is a machine-readable profile covering visual traits, production method, palette reference, and key distinguishing characteristics. Use for substyle classification, prompt generation, or style matching.",
+  "substyles": [
+    {
+      "id": "warhol",
+      "name": "Warhol Silkscreen Pop",
+      "period": "1962–1987",
+      "origin": "New York, USA",
+      "key_artists": ["Andy Warhol"],
+      "key_works": [
+        "Campbell's Soup Cans (1962)",
+        "Marilyn Diptych (1962)",
+        "Brillo Boxes (1964)",
+        "Mao (1972)"
+      ],
+      "visual_traits": {
+        "outline": "Photo-derived — from high-contrast photographic transfer, not drawn. Slight softness.",
+        "fill": "Flat, solid, non-naturalistic color fills over photographic structure",
+        "texture": "Photo-screen grain; silkscreen ink deposit variation; registration drift between color layers",
+        "color_logic": "Unnatural color assignment; vivid saturation; background is always single flat color",
+        "text_role": "Minimal — product labels kept authentic; portrait titles not integrated",
+        "repetition": "Serial grid — same image repeated N times with color variation",
+        "depth": "None — flat, no environmental context"
+      },
+      "production_technique": "Photo-silkscreen on canvas",
+      "color_palette_refs": ["warhol-marilyn-pink", "warhol-marilyn-electric-blue", "warhol-marilyn-orange", "warhol-campbells", "warhol-dayglo"],
+      "material_texture_ref": "warhol-silkscreen",
+      "grid_system_ref": "warhol-4x4",
+      "prompt_ref": "prompts/warhol-style-prompts.json",
+      "distinguishing_from_others": {
+        "vs_lichtenstein": "No Ben Day dots; photo-derived outline (not drawn); grid format (not single image); celebrity/product subject (not comic narrative)",
+        "vs_haring": "No continuous line; serial repetition (not all-over figures); photo source (not original icons)",
+        "vs_basquiat": "No raw paint texture; no text-as-content; mechanical production (not expressive)"
+      },
+      "common_mistakes": [
+        "Adding Ben Day dots (Lichtenstein's technique, not Warhol's)",
+        "Using drawn bold outlines (Warhol's outlines come from photos)",
+        "Naturalistic color on faces/subjects",
+        "Showing environmental context or backgrounds"
+      ]
+    },
+    {
+      "id": "lichtenstein",
+      "name": "Lichtenstein Comic Pop",
+      "period": "1961–1997",
+      "origin": "New York, USA",
+      "key_artists": ["Roy Lichtenstein"],
+      "key_works": [
+        "Look Mickey (1961)",
+        "Whaam! (1963)",
+        "Drowning Girl (1963)",
+        "Brushstroke (1965)"
+      ],
+      "visual_traits": {
+        "outline": "Thick, uniform, hand-drawn black outlines. Consistent weight. Drawn (not photo-derived).",
+        "fill": "Flat primary color fills; white for highlights; black for deep shadows",
+        "texture": "Ben Day dots for midtones — cyan or red circles on white ground, regular grid",
+        "color_logic": "Primary triad (red/yellow/blue) + black + white + one dot color (cyan or red). Maximum 5-6 values.",
+        "text_role": "Integral — speech bubbles with bold all-caps text; onomatopoeia at large scale",
+        "repetition": "Thematic series — different images, same visual language. Not literal grid.",
+        "depth": "Compressed — dramatic angles and foreshortening but no atmospheric depth"
+      },
+      "production_technique": "Hand-painted on canvas using stencil for dots",
+      "color_palette_refs": ["lichtenstein-primary", "lichtenstein-red-dots"],
+      "material_texture_ref": "lichtenstein-hand-painted",
+      "grid_system_ref": "lichtenstein-thematic-series",
+      "prompt_ref": "prompts/lichtenstein-style-prompts.json",
+      "distinguishing_from_others": {
+        "vs_warhol": "Has Ben Day dots; drawn bold outline (not photo); single image not grid; comic source (not celebrity photo)",
+        "vs_haring": "Has dots; has speech bubbles; appropriated comic source (not original); narrative frozen moment (not symbol system)",
+        "vs_basquiat": "No layered surface; no scrawled text; no raw canvas; clean mechanical precision"
+      },
+      "common_mistakes": [
+        "Using random or scattered dots instead of regular grid",
+        "More than 5-6 colors in one composition",
+        "Soft outlines or variable outline weight",
+        "Gradients instead of flat fills"
+      ]
+    },
+    {
+      "id": "haring",
+      "name": "Haring Street-Pop",
+      "period": "1980–1990",
+      "origin": "New York, USA",
+      "key_artists": ["Keith Haring"],
+      "key_works": [
+        "Radiant Baby (1982)",
+        "Crack is Wack mural (1986)",
+        "Pop Shop prints (1986–1990)",
+        "Tuttomundo mural (1989)"
+      ],
+      "visual_traits": {
+        "outline": "Uniform weight continuous line — marker or ink brush. Line IS the image.",
+        "fill": "Flat single color per form; line and fill are separate elements",
+        "texture": "None — flat, clean, energetic surface",
+        "color_logic": "Pure primaries and secondaries; flat; no modeling; line always present",
+        "text_role": "Secondary — small text sometimes; line carries primary meaning",
+        "repetition": "All-over organic density — same icons distributed across surface",
+        "depth": "None — flat, non-illusionist"
+      },
+      "production_technique": "Marker on paper; ink on canvas; spray paint on walls; serigraphy for prints",
+      "color_palette_refs": ["haring-black-white", "haring-primary"],
+      "material_texture_ref": "haring-marker-smooth",
+      "grid_system_ref": "haring-allover",
+      "prompt_ref": "prompts/street-art-pop-prompts.json",
+      "icon_vocabulary": [
+        "Crawling radiant baby",
+        "Barking dog",
+        "TV/heart symbol",
+        "UFO/flying saucer",
+        "Human figure with radiant energy lines",
+        "Snake entangling human figure",
+        "Pyramid with eye"
+      ],
+      "distinguishing_from_others": {
+        "vs_warhol": "Original icons (not appropriated); continuous line (not photo silkscreen); all-over (not grid)",
+        "vs_lichtenstein": "No dots; no speech bubbles; original iconography (not comic source); democratic/street context",
+        "vs_basquiat": "Clean controlled line (not raw); no text-as-content; no layered surface; positive social message"
+      }
+    },
+    {
+      "id": "basquiat",
+      "name": "Basquiat Neo-Expressionist Pop",
+      "period": "1980–1988",
+      "origin": "New York, USA",
+      "key_artists": ["Jean-Michel Basquiat"],
+      "key_works": [
+        "SAMO tag (1978–1980)",
+        "Untitled (Skull) (1981)",
+        "La Hara (1981)",
+        "Irony of Negro Policeman (1981)"
+      ],
+      "visual_traits": {
+        "outline": "Expressive, variable — sometimes hard, sometimes scrawled; not uniform weight",
+        "fill": "Layered, visible history; raw canvas shows through; not flat fills",
+        "texture": "Multi-layer: paint, spray, crayon, collage, scratching",
+        "color_logic": "Expressive color — not systematic; raw canvas as base; black and white dominant with vivid accents",
+        "text_role": "Primary and equal — words, names, crossed-out text carry conceptual weight",
+        "repetition": "None systematic — compositional accumulation not serial",
+        "depth": "Shallow — layered surface creates implied depth"
+      },
+      "production_technique": "Oil stick, acrylic, spray paint, xerox collage on canvas",
+      "color_palette_refs": ["basquiat-raw"],
+      "material_texture_ref": "basquiat-mixed-media",
+      "grid_system_ref": null,
+      "prompt_ref": "prompts/street-art-pop-prompts.json",
+      "distinguishing_from_others": {
+        "vs_warhol": "Raw expressive surface (not flat); text as content (not label); Black cultural identity (not celebrity culture)",
+        "vs_lichtenstein": "No dots; no clear outlines; no appropriated source; no Pop narrative clarity",
+        "vs_haring": "Raw uncontrolled (not clean); text dominant (not icon dominant); expressionist surface"
+      }
+    },
+    {
+      "id": "british-pop",
+      "name": "British Pop",
+      "period": "1956–1970",
+      "origin": "London, UK",
+      "key_artists": ["Richard Hamilton", "Peter Blake", "David Hockney", "Eduardo Paolozzi"],
+      "key_works": [
+        "Just What Is It That Makes Today's Home So Different, So Appealing? — Hamilton (1956)",
+        "Sgt. Pepper's Lonely Hearts Club Band cover — Blake (1967)",
+        "A Bigger Splash — Hockney (1967)"
+      ],
+      "visual_traits": {
+        "outline": "Variable — depends on artist",
+        "fill": "Variable — collage texture more common than flat fill",
+        "texture": "Collage elements; photographic fragments; heterogeneous surface",
+        "color_logic": "Less systematic than American Pop; more complex and nuanced",
+        "text_role": "Present but not dominant — similar to American Pop",
+        "repetition": "Less emphasis than American Pop",
+        "depth": "More illusionist depth in some works (Hockney)"
+      },
+      "production_technique": "Collage, oil painting, acrylic",
+      "color_palette_refs": [],
+      "material_texture_ref": null,
+      "distinguishing_from_others": {
+        "vs_warhol_lichtenstein": "More ironic distance; collage over flat paint; American culture as observed object",
+        "note": "British Pop is more analytically diverse — varies significantly by artist"
+      }
+    },
+    {
+      "id": "digital-pop",
+      "name": "Digital-Age Pop",
+      "period": "2010–present",
+      "origin": "Global / internet",
+      "key_artists": ["Various contemporary digital artists", "Meme culture producers"],
+      "visual_traits": {
+        "outline": "Bold digital outlines or no outline; depends on specific aesthetic",
+        "fill": "Flat neon fills; pixel art dithering; or glitch-treated fills",
+        "texture": "Pixels, compression artifacts, scan lines, glitch channel separation",
+        "color_logic": "Neon, beyond-print saturation; RGB primaries; dark backgrounds common",
+        "text_role": "Meme format — large impact text; or neon display type; or vintage computer text",
+        "repetition": "Template/meme format; wallpaper tile; GIF loop",
+        "depth": "None or heavily flattened"
+      },
+      "production_technique": "Digital — Photoshop, Illustrator, code, AI generation",
+      "color_palette_refs": ["digital-pop-neon", "digital-pop-vaporwave"],
+      "material_texture_ref": "digital-glitch",
+      "grid_system_ref": null,
+      "prompt_ref": "prompts/digital-pop-prompts.json",
+      "substyle_variants": [
+        {
+          "name": "Vaporwave Pop",
+          "colors": "Purple, pink, cyan, lavender",
+          "texture": "CRT scan lines, chrome text, 80s computer graphics"
+        },
+        {
+          "name": "Glitch Pop",
+          "colors": "Neon on dark; channel separation",
+          "texture": "Color channel offset, data corruption, compression blocks"
+        },
+        {
+          "name": "Pixel Pop",
+          "colors": "Indexed color palette (8-bit or 16-bit)",
+          "texture": "Pixel grid, ordered dithering"
+        },
+        {
+          "name": "Meme Pop",
+          "colors": "High contrast, any saturated palette",
+          "texture": "Clean digital; Impact font; low-res JPEG artifacts"
+        }
+      ]
+    }
+  ]
+}

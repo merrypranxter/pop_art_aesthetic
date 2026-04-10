@@ -1,0 +1,174 @@
+{
+  "version": "1.0",
+  "description": "Typography specifications for Pop Art implementation. Covers font families, sizing rules, color blocking, and container (speech bubble) specifications per substyle.",
+  "systems": [
+    {
+      "id": "lichtenstein-comic",
+      "substyle": "lichtenstein",
+      "name": "Lichtenstein Comic Book Typography",
+      "description": "Hand-lettered comic book typography as simulated by Lichtenstein",
+      "body_text": {
+        "font_family_preferred": "Bangers",
+        "font_family_fallbacks": ["Comic Neue Bold", "Impact", "Arial Black"],
+        "font_weight": 700,
+        "case": "UPPERCASE",
+        "letter_spacing": "0.02em",
+        "line_height": 1.2,
+        "size_relationship": "10-25% of composition height for speech content",
+        "color": "#000000",
+        "rendering": "crisp (no anti-aliasing blur)"
+      },
+      "speech_bubble": {
+        "shape": "oval",
+        "outline_width": "3-5% of bubble height",
+        "outline_color": "#000000",
+        "fill_color": "#FFFFFF",
+        "tail_type": "triangle",
+        "tail_size": "15-20% of bubble width",
+        "padding": "8-12% of bubble height",
+        "max_text_lines": 3,
+        "font_family": "Bangers",
+        "font_weight": 700,
+        "text_color": "#000000"
+      },
+      "thought_bubble": {
+        "shape": "cloud (series of circles)",
+        "outline_width": "same as speech bubble",
+        "fill_color": "#FFFFFF",
+        "connector": "ascending circles reducing in size"
+      },
+      "shout_bubble": {
+        "shape": "spiky/jagged outline",
+        "fill_color": "#FFFF00",
+        "alternate_fill": "#FF6600",
+        "text_case": "UPPERCASE",
+        "outline_color": "#000000"
+      },
+      "caption_box": {
+        "shape": "rectangle",
+        "fill_color": "#FFFF00",
+        "alternate_fills": ["#FF6600", "#FFFFFF"],
+        "outline_color": "#000000",
+        "outline_width": "2-4px",
+        "text_color": "#000000"
+      },
+      "onomatopoeia": {
+        "font_family": "Chunk Five",
+        "font_family_fallbacks": ["Black Ops One", "Righteous", "Impact"],
+        "size": "30-60% of composition height",
+        "fill_color": "#FF0000",
+        "fill_alternates": ["#FFFF00", "#0000FF"],
+        "outline_color": "#000000",
+        "outline_width": "5-8% of letter height",
+        "shadow": {
+          "color": "#000000",
+          "offset_x": "4-6% of letter height",
+          "offset_y": "4-6% of letter height"
+        },
+        "examples": ["WHAM!", "BLAM!", "POW!", "ZAP!", "KRASH!", "SPLASH!"]
+      }
+    },
+    {
+      "id": "warhol-product",
+      "substyle": "warhol",
+      "name": "Warhol Product Label Typography",
+      "description": "Typography derived from consumer product labels — kept authentic to source",
+      "product_label": {
+        "approach": "Preserve original brand typeface verbatim",
+        "font_source": "Match product packaging typography exactly",
+        "common_types": ["Script (Campbell's)", "Condensed Sans (Brillo)", "Serif Display (Heinz)"],
+        "color": "Match original but may be intensified by 10-20%",
+        "scaling": "Monumental — small label text enlarged to painting scale"
+      },
+      "silkscreen_text": {
+        "font_style": "Bold, stencil-like",
+        "weight": 900,
+        "case": "UPPERCASE",
+        "spacing": "Tight to normal",
+        "color_approach": "Single flat color, no gradient",
+        "typical_fonts": ["Impact", "Franklin Gothic Heavy", "Arial Black"]
+      }
+    },
+    {
+      "id": "haring-minimal",
+      "substyle": "haring",
+      "name": "Haring Minimal Text",
+      "description": "Haring's typography is minimal — line carries meaning, text is supporting role",
+      "text_role": "secondary — image/line is primary",
+      "body_text": {
+        "font_family": "Permanent Marker",
+        "font_family_fallbacks": ["Cabin Sketch", "Patrick Hand"],
+        "font_weight": 700,
+        "case": "UPPERCASE",
+        "size_relationship": "Small relative to figure scale — text does not dominate",
+        "color": "#000000",
+        "letter_forms": "Rounded, friendly — matches figure iconography"
+      },
+      "text_color_combinations": [
+        { "text": "#FFFFFF", "background": "#000000", "use": "Dark ground work" },
+        { "text": "#000000", "background": "#FF0000", "use": "Red background work" },
+        { "text": "#000000", "background": "#FFFF00", "use": "Yellow background work" }
+      ]
+    },
+    {
+      "id": "basquiat-raw",
+      "substyle": "basquiat",
+      "name": "Basquiat Raw Lettering",
+      "description": "Basquiat's handwritten, scrawled, crossed-out text system — text is primary content",
+      "text_role": "primary — text carries equal or greater conceptual weight than imagery",
+      "handwriting": {
+        "style": "Mixed print and cursive, inconsistent",
+        "baseline": "Irregular — floats, tilts, stacks",
+        "case": "Mix of ALL CAPS and mixed case",
+        "corrections": "Words crossed out with single or double line — kept visible",
+        "repetition": "Words repeated multiple times for emphasis"
+      },
+      "materials": {
+        "primary": "Oil stick, wax crayon",
+        "secondary": "Spray paint, acrylic brush",
+        "tertiary": "Scratching into wet paint surface"
+      },
+      "text_colors": {
+        "dominant": ["#FFFFFF", "#000000", "#CC9900"],
+        "accent": ["#CC0022", "#0047AB"],
+        "note": "Colors emerge from painting process, not designed system"
+      },
+      "recurring_text_motifs": [
+        "© (copyright symbol — ironic)",
+        "CROWN ♛",
+        "SAMO©",
+        "Crossed-out words",
+        "Medical/anatomical terms",
+        "Names of athletes and historical figures",
+        "Brand names",
+        "Dollar amounts"
+      ]
+    },
+    {
+      "id": "digital-pop-meme",
+      "substyle": "digital-pop",
+      "name": "Digital Pop / Meme Typography",
+      "description": "Contemporary digital Pop typography — meme format, internet culture",
+      "impact_meme": {
+        "font_family": "Impact",
+        "font_family_fallbacks": ["Arial Black", "Haettenschweiler"],
+        "case": "UPPERCASE",
+        "color": "#FFFFFF",
+        "outline_color": "#000000",
+        "outline_width": "3-5px hard stroke",
+        "placement": "Top and/or bottom of image",
+        "size": "6-10% of image height"
+      },
+      "neon_display": {
+        "font_family": "Bebas Neue",
+        "font_family_fallbacks": ["Oswald", "Anton"],
+        "case": "UPPERCASE",
+        "color": "#00FFFF",
+        "glow_color": "#00FFFF",
+        "glow_radius": "4-8px",
+        "background": "#000000",
+        "use": "Neon sign aesthetic, digital-age title treatment"
+      }
+    }
+  ]
+}

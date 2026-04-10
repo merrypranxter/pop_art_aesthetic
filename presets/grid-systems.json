@@ -1,0 +1,164 @@
+{
+  "version": "1.0",
+  "description": "Grid and repetition system specifications for Pop Art serial compositions. Covers Warholian portrait grids, product repetition, Haring all-over density systems, and wallpaper tile patterns.",
+  "grids": [
+    {
+      "id": "warhol-2x2",
+      "name": "Warhol 2×2 Portrait Grid",
+      "substyle": "warhol",
+      "description": "Classic small Warhol grid — 4 panels, each with different color variation",
+      "columns": 2,
+      "rows": 2,
+      "total_cells": 4,
+      "cell_size_px": 400,
+      "gutter_px": 0,
+      "total_width_px": 800,
+      "total_height_px": 800,
+      "variation_mode": "color_per_cell",
+      "color_slots": ["background", "face", "hair", "lips"],
+      "registration_drift_px": 3,
+      "color_strategy": {
+        "type": "hue_rotation",
+        "rotation_step_degrees": 60,
+        "note": "Each panel rotates color relationships by ~60 degrees from previous"
+      },
+      "reference_works": ["Marilyn Diptych — portion", "Elvis 2-panel"]
+    },
+    {
+      "id": "warhol-4x4",
+      "name": "Warhol 4×4 Portrait Grid",
+      "substyle": "warhol",
+      "description": "Medium Warhol grid — 16 panels covering full color variation range",
+      "columns": 4,
+      "rows": 4,
+      "total_cells": 16,
+      "cell_size_px": 240,
+      "gutter_px": 0,
+      "total_width_px": 960,
+      "total_height_px": 960,
+      "variation_mode": "color_per_cell",
+      "color_slots": ["background", "face", "hair", "lips", "eye_shadow"],
+      "registration_drift_px": 3,
+      "color_strategy": {
+        "type": "full_rotation",
+        "note": "16 cells covers full hue cycle with some repetition at varied saturation"
+      },
+      "reference_works": ["Sixteen Jackies (1964)", "Flowers (1964)"]
+    },
+    {
+      "id": "warhol-strip",
+      "name": "Warhol Horizontal Strip",
+      "substyle": "warhol",
+      "description": "Single-row horizontal repetition — Mao, Elvis strip format",
+      "columns": 8,
+      "rows": 1,
+      "total_cells": 8,
+      "cell_size_px": 200,
+      "gutter_px": 0,
+      "total_width_px": 1600,
+      "total_height_px": 200,
+      "variation_mode": "gradual_color_shift",
+      "color_strategy": {
+        "type": "sequential_shift",
+        "shift_per_step": "slight hue + saturation variation",
+        "note": "Colors drift gradually across the strip"
+      },
+      "reference_works": ["Thirty-Six Elvis Presley (1963) strip detail"]
+    },
+    {
+      "id": "warhol-100-cans",
+      "name": "Warhol 100 Cans Grid",
+      "substyle": "warhol",
+      "description": "Large-scale product repetition — single image repeated without color variation",
+      "columns": 10,
+      "rows": 10,
+      "total_cells": 100,
+      "cell_size_px": 120,
+      "gutter_px": 0,
+      "total_width_px": 1200,
+      "total_height_px": 1200,
+      "variation_mode": "none",
+      "color_strategy": {
+        "type": "identical",
+        "note": "All cells identical — density of repetition is the visual event"
+      },
+      "variation_source": {
+        "type": "printing_artifacts_only",
+        "description": "Slight ink density and registration variation per cell simulates serial silkscreen run"
+      },
+      "reference_works": ["100 Cans (1962)"]
+    },
+    {
+      "id": "warhol-wallpaper",
+      "name": "Warhol Wallpaper Tile",
+      "substyle": "warhol",
+      "description": "Seamlessly tiling motif for gallery wallpaper installation style",
+      "tile_mode": "seamless_repeat",
+      "tile_size_px": 200,
+      "tile_offset": {
+        "type": "none",
+        "note": "Simple grid repeat — no brick offset"
+      },
+      "variation_mode": "none_or_subtle",
+      "color_strategy": {
+        "type": "two_color",
+        "description": "Single motif color on single ground color — high contrast",
+        "examples": [
+          { "motif": "#FFD700", "ground": "#FF69B4", "description": "Gold on pink — Cow Wallpaper reference" },
+          { "motif": "#000000", "ground": "#FFFF00", "description": "Black on yellow" },
+          { "motif": "#FF0000", "ground": "#00FFFF", "description": "Red on cyan" }
+        ]
+      },
+      "motif_examples": ["cow silhouette", "flower head", "celebrity face silhouette", "dollar sign"],
+      "reference_works": ["Cow Wallpaper (1966)", "Flowers (repeated install)"]
+    },
+    {
+      "id": "lichtenstein-thematic-series",
+      "name": "Lichtenstein Thematic Series Layout",
+      "substyle": "lichtenstein",
+      "description": "Not a grid — individual canvases in a thematic series. Different scene, same visual language.",
+      "layout_type": "series_not_grid",
+      "cell_count": "variable (3-15 works per series)",
+      "variation_mode": "subject_per_cell_consistent_style",
+      "consistency_rules": [
+        "Same dot pattern across series",
+        "Same palette system across series",
+        "Same outline weight across series",
+        "Different scene/image in each"
+      ],
+      "reference_works": ["Brushstroke series", "Mirror series", "Modern Paintings series"]
+    },
+    {
+      "id": "haring-allover",
+      "name": "Haring All-Over Figure Density",
+      "substyle": "haring",
+      "description": "Haring's non-grid organic repetition — figures fill space completely at varying density",
+      "layout_type": "organic_all_over",
+      "density_model": {
+        "type": "variable_density",
+        "low_density_zone": "~1 figure per 200px² equivalent",
+        "high_density_zone": "~1 figure per 80px² equivalent",
+        "distribution": "organic — clusters and sparse zones"
+      },
+      "figure_variation": {
+        "scale_variation": "yes — figures vary 0.5x to 2x base size",
+        "rotation": "yes — figures rotate freely",
+        "overlap": "yes — figures overlap and interweave"
+      },
+      "reference_works": ["Crack is Wack (1986)", "Tuttomundo mural (1989)"]
+    }
+  ],
+  "serial_variation_algorithm": {
+    "description": "Algorithm for generating color variations across a Warhol-style grid",
+    "steps": [
+      "1. Define base image (single portrait or product silhouette)",
+      "2. Identify N color slots (background, face, hair, etc.)",
+      "3. For each cell in grid, assign independent hue to each slot",
+      "4. Hue assignment strategy: rotate by 360/total_cells degrees, or random from substyle palette",
+      "5. Apply small random registration drift to each color layer",
+      "6. Apply small random ink density variation (±5%)",
+      "7. Composite: black key layer on top, color fills below"
+    ],
+    "javascript_pseudocode": "cells.forEach((cell, i) => { cell.background = rotateHue(basePalette.background, i * (360/cells.length)); cell.face = rotateHue(basePalette.face, i * (360/cells.length) + 120); })"
+  }
+}

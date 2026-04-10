@@ -1,0 +1,137 @@
+{
+  "version": "1.0",
+  "description": "Ready-to-use AI image generation prompts in Roy Lichtenstein comic book Pop Art style. Each prompt specifies the Ben Day dot system, primary color palette, bold outlines, and comic book source aesthetic.",
+  "style_anchor": "Roy Lichtenstein comic book pop art style",
+  "universal_style_keywords": [
+    "Ben Day halftone dots",
+    "bold black outlines",
+    "primary colors only",
+    "flat color fills",
+    "comic book panel style",
+    "no gradients",
+    "Roy Lichtenstein aesthetic",
+    "regular dot grid pattern"
+  ],
+  "universal_negative_prompts": [
+    "no gradients",
+    "no soft shadows",
+    "no photorealistic rendering",
+    "no pastel colors",
+    "no Warhol silkscreen style",
+    "no random dot scatter"
+  ],
+  "prompts": [
+    {
+      "id": "lichtenstein-crying-woman",
+      "name": "Lichtenstein Romance Comic Close-Up",
+      "base_prompt": "Roy Lichtenstein romance comic book style, close-up of woman's face with single tear, Ben Day cyan halftone dots for shading, bold black outlines, flat primary color fills, white speech bubble with bold all-caps emotional text, dramatic cropping, no gradients",
+      "midjourney_version": "Lichtenstein style crying woman, close-up face, Ben Day cyan dots, thick black outlines, red and yellow flat fills, white speech bubble, comic book romance panel, no gradients --ar 3:4",
+      "dalle_version": "A close-up portrait of a woman's face in the style of Roy Lichtenstein's romance comics: Ben Day cyan halftone dots in shaded areas, thick uniform black outlines, flat red and yellow color fills, white speech bubble in corner with dramatic all-caps text, primary colors only, no gradients, no soft shadows",
+      "style_keywords": ["romance comic", "crying woman", "speech bubble", "close-up", "Ben Day cyan"],
+      "dot_specs": "cyan dots, 30-50% coverage, regular grid",
+      "color_palette": "red fill, yellow fill, white highlight, black outline, cyan dots"
+    },
+    {
+      "id": "lichtenstein-war-explosion",
+      "name": "Lichtenstein War Comic — Explosion",
+      "base_prompt": "Roy Lichtenstein WHAAM! style, jet fighter firing missile at aircraft exploding, bold WHAAM! onomatopoeia text integrated with image, Ben Day red halftone dots in explosion areas, flat primary colors, bold black outlines, comic war panel, no gradients",
+      "midjourney_version": "Lichtenstein WHAAM! style, fighter jet explosion, bold WHAAM! text, Ben Day red dots, primary colors, thick black outlines, war comic panel, flat fills --ar 2:1",
+      "dalle_version": "War comic panel in Roy Lichtenstein's WHAAM! style: fighter aircraft firing missile, massive explosion with 'WHAAM!' text integrated, Ben Day red halftone dots in explosion smoke, bold black outlines on aircraft, flat primary colors (red, yellow, blue), white background in fighter area, no gradients",
+      "style_keywords": ["WHAAM!", "war comic", "explosion", "onomatopoeia", "fighter jet"],
+      "dot_specs": "red dots in smoke/explosion areas, varied density",
+      "composition_notes": "Two-panel composition: left panel = jet firing; right panel = target exploding"
+    },
+    {
+      "id": "lichtenstein-drowning",
+      "name": "Lichtenstein Drowning Girl / Melodrama",
+      "base_prompt": "Roy Lichtenstein Drowning Girl style, woman's face emerging from stylized waves, Ben Day blue halftone dots in water areas, dramatic all-caps speech bubble text expressing despair, bold black outlines, stylized wavy lines for water, primary colors, no gradients",
+      "midjourney_version": "Lichtenstein drowning girl style, woman in stylized blue waves, Ben Day blue dots, dramatic speech bubble, thick black outlines, primary colors, comic book melodrama --ar 3:4",
+      "dalle_version": "A woman's face just above stylized waves in Roy Lichtenstein's Drowning Girl style: Ben Day blue halftone dots in wave areas, bold speech bubble with dramatic text, thick uniform black outlines on waves and figure, primary color fills, no gradients",
+      "style_keywords": ["Drowning Girl", "waves", "melodrama", "speech bubble", "close-up"],
+      "dot_specs": "blue dots in water, cyan dots in face shadow",
+      "speech_bubble_text": "I DON'T CARE! I'D RATHER SINK THAN CALL BRAD FOR HELP!"
+    },
+    {
+      "id": "lichtenstein-still-life",
+      "name": "Lichtenstein Still Life",
+      "base_prompt": "Roy Lichtenstein still life style, [household objects], Ben Day halftone dots in shadow areas, bold black outlines, flat primary colors, compressed depth, graphic simplification of everyday objects, no gradients, comic-book rendering of mundane objects",
+      "midjourney_version": "[objects] Lichtenstein still life style, Ben Day dots, bold black outlines, flat red yellow blue fills, compressed graphic space, no gradients --ar 4:3",
+      "dalle_version": "[household objects] rendered in Roy Lichtenstein's still life style: bold black uniform outlines, flat primary color fills, Ben Day cyan halftone dots for shading, compressed graphic space with minimal depth, no gradients, everyday objects treated as graphic forms",
+      "style_keywords": ["still life", "household objects", "graphic simplification", "everyday subject"],
+      "subject_examples": ["ball of twine", "golf ball", "tire", "medicine cabinet", "brushstroke", "banana"]
+    },
+    {
+      "id": "lichtenstein-brushstroke",
+      "name": "Lichtenstein Brushstroke",
+      "base_prompt": "Roy Lichtenstein Brushstroke series style, an abstract brushstroke depicted as flat graphic, wavy brushstroke shape with bold black outline, Ben Day dots indicating implied texture, primary color fill, flat background, painting the act of painting — meta gesture",
+      "midjourney_version": "Lichtenstein Brushstroke style, abstract brushstroke as flat graphic object, thick black outline around stroke shape, Ben Day dots, primary [color] fill, flat background --ar 2:1",
+      "dalle_version": "An abstract brushstroke depicted as a flat graphic object in Roy Lichtenstein's Brushstroke style: thick bold black outline defining the stroke shape, flat [color] fill inside, Ben Day dots suggesting movement, flat background, the brushstroke as subject rather than tool",
+      "style_keywords": ["Brushstroke series", "meta-painting", "gesture as object", "abstract form"],
+      "concept_notes": "The brushstroke is depicted flat — the gesture of painting is turned into a pop art image"
+    },
+    {
+      "id": "lichtenstein-mirror",
+      "name": "Lichtenstein Mirror Series",
+      "base_prompt": "Roy Lichtenstein Mirror series style, circular or oval mirror with Ben Day halftone dots in reflective areas, light arc suggesting reflection, bold black outline around mirror edge, flat background, abstract near-geometric composition, subtle reflection abstraction",
+      "midjourney_version": "Lichtenstein mirror style, circular mirror, Ben Day dots in reflection area, light arc, bold black outline, flat background, near-abstract --ar 1:1",
+      "style_keywords": ["Mirror series", "circular", "reflection abstraction", "near-geometric"],
+      "notes": "Mirror series are among Lichtenstein's most abstract works — primarily dot fields and arcs"
+    },
+    {
+      "id": "lichtenstein-art-history-parody",
+      "name": "Lichtenstein Art History Parody",
+      "base_prompt": "Roy Lichtenstein art history quotation style, [famous painting subject] rendered as comic book print, Ben Day halftone dots replacing original brushwork, bold black outlines replacing original mark-making, flat primary color fills, famous composition adapted to comic printing aesthetic",
+      "midjourney_version": "[famous painting] Lichtenstein style, comic book dots replacing brushwork, bold black outlines, primary colors, flat fills --ar [original ratio]",
+      "dalle_version": "[famous painting subject, e.g. 'Monet's water lilies' or 'Picasso's Guernica'] reinterpreted in Roy Lichtenstein's comic book style: Ben Day halftone dots replacing the original painterly marks, bold black outlines defining all forms, flat primary color fills, comic book printing aesthetic",
+      "style_keywords": ["art history quotation", "reinterpretation", "Monet style", "Picasso style"],
+      "subject_examples": [
+        "Monet haystacks as comic print",
+        "Mondrian grid as comic panel",
+        "Picasso portrait as comic dots",
+        "Van Gogh starry night as halftone"
+      ]
+    },
+    {
+      "id": "lichtenstein-modern-building",
+      "name": "Lichtenstein Modern Building",
+      "base_prompt": "Roy Lichtenstein Modern Paintings series style, modernist glass office building or architectural form, Ben Day cyan halftone dots in sky/reflective glass areas, bold black outlines on building edges, flat yellow/blue color fills, compressed graphic rendering of architecture, no gradients",
+      "midjourney_version": "Lichtenstein Modern Paintings style, modernist building, Ben Day cyan dots in sky, bold black outlines, flat fills, architectural graphic --ar 3:4",
+      "style_keywords": ["Modern Paintings series", "architecture", "glass building", "urban"],
+      "notes": "Sky areas and glass reflections become the dot fields; structural lines become the outlines"
+    },
+    {
+      "id": "lichtenstein-couple-romance",
+      "name": "Lichtenstein Romantic Couple",
+      "base_prompt": "Roy Lichtenstein romance comic close-up, man and woman in emotional embrace or pre-kiss moment, Ben Day cyan dots for shading, bold black outlines, flat primary colors, speech bubble or thought bubble with melodramatic text, comic book romance panel drama",
+      "midjourney_version": "Lichtenstein romance comic, couple close-up, Ben Day cyan dots, bold outlines, speech bubble, primary colors, melodramatic --ar 3:4",
+      "speech_bubble_examples": [
+        "WE ROSE UP SLOWLY... AS IF WE DIDN'T BELONG TO THE OUTSIDE WORLD ANY LONGER",
+        "I KNOW HOW YOU MUST FEEL, BRAD",
+        "OH, JEFF... I LOVE YOU, TOO... BUT..."
+      ]
+    },
+    {
+      "id": "lichtenstein-pow-onomatopoeia",
+      "name": "Lichtenstein Onomatopoeia Title",
+      "base_prompt": "Roy Lichtenstein onomatopoeia text painting, large POW! or WHAM! or BLAM! text as primary subject, bold block letterforms with black outline, flat primary color fill on letters, explosion burst or action lines radiating from text, primary color background, text as image",
+      "midjourney_version": "[WHAM! / POW! / BLAM!] Lichtenstein style, large bold block letters, black outline, primary color fill, explosion burst background, Ben Day dots in background --ar 1:1",
+      "style_keywords": ["onomatopoeia", "text as image", "WHAM", "POW", "explosion burst"],
+      "letter_fill_options": ["red on yellow", "yellow on blue", "white on red", "blue on white"]
+    },
+    {
+      "id": "lichtenstein-telephone",
+      "name": "Lichtenstein Communication Objects",
+      "base_prompt": "Roy Lichtenstein style, [communication device — telephone, telegram, etc.], flat graphic object, Ben Day dots, bold black outlines, primary colors, compressed graphic, everyday object as graphic icon, comic book advertising illustration aesthetic",
+      "midjourney_version": "[telephone/communication object] Lichtenstein style, flat graphic, Ben Day dots, bold black outlines, primary color fills --ar 1:1",
+      "style_keywords": ["communication objects", "graphic object", "commodity"]
+    },
+    {
+      "id": "lichtenstein-landscape",
+      "name": "Lichtenstein Landscape",
+      "base_prompt": "Roy Lichtenstein landscape style, [scene] with sky, sea, or horizon, Ben Day cyan dots in sky areas, bold black horizontal lines for ocean waves, flat yellow or green foreground, bold black outlines, primary palette, compressed graphic space, minimal elements",
+      "midjourney_version": "[landscape subject] Lichtenstein style, Ben Day cyan sky, bold black wave lines, flat yellow green, primary palette, graphic compression --ar 16:9",
+      "style_keywords": ["landscape", "sky dots", "wave lines", "horizon"],
+      "notes": "Sky always becomes a cyan dot field; waves become bold black parallel arcs; land is flat color"
+    }
+  ]
+}
