@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "description": "Ready-to-use AI image generation prompts in Warhol silkscreen style. Each prompt includes base prompt text, style keywords, color specification, and negative prompts. Tested across Midjourney, DALL-E, and Stable Diffusion.",
+  "style_anchor": "Andy Warhol silkscreen style",
+  "universal_style_keywords": [
+    "flat color fills",
+    "no gradients",
+    "non-naturalistic vivid colors",
+    "photographic silkscreen transfer",
+    "silkscreen printing flatness",
+    "bold flat single-color background",
+    "Andy Warhol aesthetic"
+  ],
+  "universal_negative_prompts": [
+    "no gradients",
+    "no realistic shadows",
+    "no soft lighting",
+    "no Ben Day dots",
+    "no drawn outlines",
+    "no realistic skin tone",
+    "no background detail"
+  ],
+  "prompts": [
+    {
+      "id": "warhol-celebrity-portrait",
+      "name": "Warhol Celebrity Portrait — Generic",
+      "subject_slot": "[celebrity name or description]",
+      "base_prompt": "Andy Warhol silkscreen portrait, [celebrity], flat electric pink background, vivid non-naturalistic face colors, hot pink face, golden yellow hair, cyan eye shadow, photographic high-contrast transfer, flat ink fills, no gradients, registration imperfection",
+      "midjourney_version": "[celebrity portrait] Andy Warhol style silkscreen, flat hot pink background, electric yellow hair, non-naturalistic vivid face colors, photographic transfer, flat ink deposit, bold contrast --style raw --ar 1:1",
+      "dalle_version": "A portrait of [celebrity] in the style of Andy Warhol's Marilyn silkscreen series: flat electric pink background, vivid non-naturalistic colors on face (golden skin, yellow hair, cyan eye shadow), photographic outline transfer, completely flat color fills, no gradients, no realistic shadows",
+      "style_keywords": ["silkscreen", "flat fills", "non-naturalistic color", "photographic transfer", "celebrity portrait"],
+      "color_slots": {
+        "background": "hot pink #FF69B4 or electric blue #0047AB or orange #FF6600",
+        "face": "gold #FFD700 or lime green #90EE90 or pink #FF69B4",
+        "hair": "electric yellow #FFFF00 or gold #FFD700",
+        "lips": "red #FF0000 or deep pink #FF1493",
+        "eye_shadow": "teal #00CED1 or purple #8A2BE2"
+      },
+      "notes": "For serial grid, describe 'repeated 4 times with different colors each'"
+    },
+    {
+      "id": "warhol-marilyn-grid",
+      "name": "Warhol Marilyn-Style Grid",
+      "base_prompt": "Andy Warhol Marilyn Diptych style, 2x2 grid of the same portrait with different vivid color schemes per panel, flat silkscreen fills, non-naturalistic celebrity portrait colors, photographic transfer technique, bold flat background colors, no gradients, no realistic shading",
+      "midjourney_version": "Warhol Marilyn style 4-panel portrait grid, same face four times with different electric colors each panel, silkscreen flat fills, hot pink / electric blue / lime / orange backgrounds, non-naturalistic --ar 1:1 --style raw",
+      "dalle_version": "A 2x2 grid of the same woman's portrait, each panel with completely different vivid flat colors in Andy Warhol's Marilyn Diptych style. Flat color fills, non-naturalistic (pink face, yellow hair, etc.), photographic transfer outline, no gradients.",
+      "style_keywords": ["serial grid", "4-panel", "Marilyn Diptych", "color variation", "silkscreen"],
+      "notes": "Emphasize 'different colors in each panel' to trigger serial variation logic"
+    },
+    {
+      "id": "warhol-product-can",
+      "name": "Warhol Product — Soup Can / Consumer Item",
+      "subject_slot": "[product name]",
+      "base_prompt": "Andy Warhol Campbell's Soup Cans style, [product] depicted in flat silkscreen print, consumer product label colors preserved but slightly intensified, flat background, clean graphic, no shadow, no environment, no gradients, product-as-painting",
+      "midjourney_version": "[product] in Andy Warhol Campbell's Soup style, flat silkscreen, product label colors, clean graphic, white or flat background, no realistic shadows --ar 2:3",
+      "dalle_version": "A [product] rendered in the style of Andy Warhol's Campbell's Soup Cans: flat silkscreen print quality, product label colors closely matching original packaging but intensified, flat background, completely flat fills, no shadows, no gradients, consumer product as fine art subject",
+      "style_keywords": ["consumer product", "product label", "flat graphic", "Campbell's Soup Cans reference"],
+      "notes": "Colors should match the actual product's palette rather than be reassigned. Transformation is context and scale, not color."
+    },
+    {
+      "id": "warhol-brillo-box",
+      "name": "Warhol Brillo Box Style",
+      "base_prompt": "Andy Warhol Brillo Boxes style, consumer product packaging rendered as fine art, flat graphic reproduction of [product] shipping box, bold sans-serif stencil typography, flat primary product colors, no shadows, no gradients, package design as artwork",
+      "midjourney_version": "Warhol Brillo Box style, [product] packaging box, flat graphic silkscreen, stencil typography, product brand colors, clean flat fills --ar 1:1",
+      "style_keywords": ["product packaging", "shipping box", "stencil type", "consumer goods"],
+      "notes": "Brillo boxes specifically emphasize the packaging/label as art subject"
+    },
+    {
+      "id": "warhol-mao-portrait",
+      "name": "Warhol Mao / Political Figure Style",
+      "base_prompt": "Andy Warhol Mao Zedong portrait series style, iconic political figure portrait with flat vivid non-naturalistic colors, photographic transfer silkscreen, hot pink or acid green background, electric face colors, single flat background, no gradients",
+      "midjourney_version": "[political figure or iconic face] Warhol Mao series style, flat silkscreen portrait, acid green background, pink face, electric hair, photographic transfer --style raw",
+      "style_keywords": ["political portrait", "Mao series", "photographic transfer", "vivid flat color"],
+      "notes": "The Mao series uses same formula as celebrity portraits but with propaganda photo as source"
+    },
+    {
+      "id": "warhol-flowers",
+      "name": "Warhol Flowers",
+      "base_prompt": "Andy Warhol Flowers 1964 style, large hibiscus or simple flower heads on flat background, vivid non-naturalistic flower colors, photographic source treated as flat graphic, bright saturated background color, flat silkscreen print quality, high contrast",
+      "midjourney_version": "Andy Warhol Flowers (1964) style, [flower type] blooms on flat colored background, vivid non-naturalistic flower colors, silkscreen flat fills, photographic treatment, no gradients --ar 1:1 --style raw",
+      "dalle_version": "Large simple flower heads in Andy Warhol's 1964 Flowers series style: flat silkscreen print, vivid non-naturalistic colors (electric pink flowers on lime background, etc.), photographic source treated flat, no gradients, no realistic shadows",
+      "style_keywords": ["Flowers 1964", "floral", "photographic flat", "non-naturalistic"],
+      "color_combinations": [
+        "Hot pink flowers on lime green background",
+        "Red flowers on electric blue background",
+        "Yellow flowers on magenta background",
+        "Purple flowers on orange background"
+      ]
+    },
+    {
+      "id": "warhol-death-disaster",
+      "name": "Warhol Death and Disaster Series Style",
+      "base_prompt": "Andy Warhol Death and Disaster series style, [news image subject] repeated in high-contrast silkscreen, limited monochrome or near-monochrome palette, serial repetition with slight ink density variation, photographic transfer, flat, no gradients",
+      "midjourney_version": "[subject] Warhol Death and Disaster style, silkscreen high-contrast repetition, near-monochrome, limited palette, photographic transfer, slight registration imperfection",
+      "style_keywords": ["Death and Disaster", "monochrome", "serial repetition", "high contrast photo"],
+      "notes": "These works use much more restrained palette than portrait works — often 1-2 colors plus black"
+    },
+    {
+      "id": "warhol-dayglo-portrait",
+      "name": "Warhol Day-Glo Portrait (Late Period)",
+      "base_prompt": "Andy Warhol late period fluorescent silkscreen portrait, [subject], day-glo fluorescent colors: electric magenta, fluorescent cyan, lime green, hot orange, flat fills, photographic transfer, silkscreen flatness, maximum chroma saturation",
+      "midjourney_version": "[subject] Andy Warhol late period day-glo silkscreen, fluorescent magenta cyan lime, maximum saturation, flat fills, photographic outline --style raw",
+      "style_keywords": ["day-glo", "fluorescent", "maximum saturation", "late Warhol"],
+      "color_notes": "Fluorescent Magenta #FF00FF, Fluorescent Cyan #00FFFF, Lime #CCFF00, Hot Orange #FF6600"
+    },
+    {
+      "id": "warhol-electric-chair",
+      "name": "Warhol Death Symbol / Object Series Style",
+      "base_prompt": "Andy Warhol silkscreen series style, [object or symbol], single isolated object on flat background, high-contrast photographic treatment, flat vivid background color, flat fills, photographic transfer, stark isolation",
+      "midjourney_version": "[object] silkscreen print Warhol style, isolated on flat [color] background, photographic high contrast, flat fills, no shadows --style raw",
+      "style_keywords": ["isolated object", "stark background", "photographic flat", "product/symbol"]
+    },
+    {
+      "id": "warhol-dollar-sign",
+      "name": "Warhol Dollar Sign / Symbol Series",
+      "base_prompt": "Andy Warhol Dollar Sign series style, bold currency symbol or commercial symbol, flat silkscreen fills, vivid non-naturalistic colors, bold graphic form, flat background, no gradients, commercial symbol as art",
+      "midjourney_version": "[symbol] Andy Warhol Dollar Sign style, flat silkscreen, bold graphic, vivid [color] fills, no gradients --ar 1:1",
+      "style_keywords": ["symbol series", "dollar sign", "commercial symbol", "bold graphic"]
+    },
+    {
+      "id": "warhol-cow-wallpaper",
+      "name": "Warhol Wallpaper Pattern Style",
+      "base_prompt": "Andy Warhol Cow Wallpaper style, simple [motif] repeated seamlessly, [motif color] on flat [ground color] background, two-color silkscreen, high contrast, simple iconic motif, repeating wallpaper pattern",
+      "midjourney_version": "Warhol Cow Wallpaper style, [motif] repeated pattern, [color 1] on [color 2] background, two-color silkscreen, seamless repeat --tile --ar 1:1",
+      "style_keywords": ["wallpaper", "repeating pattern", "two-color", "Cow Wallpaper"],
+      "color_combinations": [
+        "Gold on hot pink",
+        "Black on yellow",
+        "White on cobalt blue",
+        "Red on cyan"
+      ]
+    },
+    {
+      "id": "warhol-self-portrait",
+      "name": "Warhol Self-Portrait Style",
+      "base_prompt": "Andy Warhol self-portrait series style, [subject] as self-portrait, hands raised or obscuring lower face optionally, stark vivid background, photographic silkscreen transfer, non-naturalistic flat colors, dramatic high contrast",
+      "midjourney_version": "[subject] Warhol self-portrait style, photographic silkscreen, hands near face, flat vivid background, non-naturalistic colors, dramatic high contrast --style raw",
+      "style_keywords": ["self-portrait", "hands-near-face composition", "stark background"]
+    }
+  ]
+}
